@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 22" width="840" height="22" role="presentation">
+  <line x1="0" y1="11" x2="392" y2="11" stroke="#4a4034"/>
+  <line x1="448" y1="11" x2="840" y2="11" stroke="#4a4034"/>
+  <text x="420" y="17" text-anchor="middle" font-family='Georgia, "Iowan Old Style", Palatino, "Book Antiqua", serif' font-size="17" fill="#e3a07a">&#10087;</text>
+</svg>
