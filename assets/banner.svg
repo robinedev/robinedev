@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-label="Aube Paul, IT engineer">
+  <rect width="840" height="210" fill="#2b241c"/>
+  <rect x="18" y="18" width="804" height="174" fill="none" stroke="#4a4034"/>
+  <text x="420" y="92" text-anchor="middle" font-family='Georgia, "Iowan Old Style", Palatino, "Book Antiqua", serif' font-size="46" font-weight="600" fill="#f2eade">Aube Paul</text>
+  <text x="420" y="120" text-anchor="middle" font-family='Verdana, Geneva, "DejaVu Sans", sans-serif' font-size="12.5" letter-spacing="4" fill="#9e917f">IT ENGINEER</text>
+  <line x1="370" y1="138" x2="470" y2="138" stroke="#e3a07a"/>
+  <g fill="#3b4a35" opacity="0.85"><path d="M40 192 70 146l30 46zM120 192 148 152l28 40zM210 192 244 142l34 50zM320 192 350 150l30 42zM470 192 502 144l32 48zM580 192 610 152l30 40zM680 192 714 142l34 50zM780 192 808 154l28 38z"/></g>
+  <g fill="#a9ba8d" opacity="0.5"><path d="M75 194 100 160l25 34zM175 194 203 156l28 38zM280 194 305 162l25 32zM395 194 425 154l30 40zM530 194 556 160l26 34zM640 194 668 156l28 38zM740 194 765 162l25 32z"/></g>
+  <rect y="192" width="840" height="18" fill="#241e17"/>
+</svg>
