@@ -1,8 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg"><img src="assets/banner-day.svg" width="600" alt="Hello, world. Aube Paul, IT engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.svg"><img src="assets/banner-day.svg" width="600" alt="Hello, world. Aube Paul"></picture>
 
-Hi, I'm Aube! I'm a senior IT engineer who builds and leads IT for startups. My work is laptops, logins, and audits (yes, I like audits).
-
-[website](https://robinedev.io) · [blog](https://robinedev.io/blog/) · [linkedin](https://www.linkedin.com/in/aubep/) · [tea chat](https://calendar.app.google/N1T7zn7EtQMpVNeX8)
+**[robinedev.io](https://robinedev.io)**
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tab-currently-night.svg"><img src="assets/tab-currently-day.svg" width="600" alt="Currently"></picture></h3>
 
@@ -21,4 +19,11 @@ Hi, I'm Aube! I'm a senior IT engineer who builds and leads IT for startups. My 
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tab-toolkit-night.svg"><img src="assets/tab-toolkit-day.svg" width="600" alt="Toolkit"></picture></h3>
 
-Jamf Pro · Fleet · Intune · Okta · Google Workspace · Bash · Python
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-jamf-night.svg"><img src="assets/badge-jamf-day.svg" height="31" alt="Jamf Pro"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-fleet-night.svg"><img src="assets/badge-fleet-day.svg" height="31" alt="Fleet"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-intune-night.svg"><img src="assets/badge-intune-day.svg" height="31" alt="Intune"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-okta-night.svg"><img src="assets/badge-okta-day.svg" height="31" alt="Okta"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-google-workspace-night.svg"><img src="assets/badge-google-workspace-day.svg" height="31" alt="Google Workspace"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-terraform-night.svg"><img src="assets/badge-terraform-day.svg" height="31" alt="Terraform"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-bash-night.svg"><img src="assets/badge-bash-day.svg" height="31" alt="Bash"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-python-night.svg"><img src="assets/badge-python-day.svg" height="31" alt="Python"></picture>
